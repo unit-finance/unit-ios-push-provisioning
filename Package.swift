@@ -10,13 +10,13 @@ let package = Package(
     name: "UnitPushProvisioning",
     defaultLocalization: "en",
     platforms: [
-        .iOS(.v16)
+        .iOS("16.4")
     ],
     products: [
         .library(name: "UnitPushProvisioning", type: .dynamic, targets: ["UnitPushProvisioning", "UnitPushProvisioningLoader"])
     ],
     dependencies: [
-        .package(url: "https://github.com/unit-finance/unit-ios-sdk.git", .upToNextMinor(from: "1.3.0"))
+        .package(url: "https://github.com/unit-finance/unit-ios-sdk.git", .upToNextMinor(from: "1.4.0"))
     ],
     targets: [
         .target(
